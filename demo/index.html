@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Tienda de ropa</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div>
+        <strong
+          ><span class="mark"
+            ><svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linejoin="round"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path
+                d="M4 8h16l1 13H3L4 8ZM8 10V6a4 4 0 1 1 8 0v4"
+              /></svg></span
+          >Tienda de ropa</strong
+        ><span class="tag">Demostración local</span>
+      </div>
+    </header>
+    <main>
+      <span class="eyebrow">Catálogo　 /　 Stock inicial</span>
+      <h1>Inventario de prendas</h1>
+      <p>
+        Consulta tallas, precios y existencias de la carga inicial. Descarga la
+        selección para revisar la reposición de prendas.
+      </p>
+      <div id="metrics" class="metrics" aria-live="polite"></div>
+      <section class="panel">
+        <div class="row filters">
+          <label
+            >Buscar<input
+              type="search"
+              id="search"
+              placeholder="Nombre o color" /></label
+          ><label
+            >Categoría<select id="category">
+              <option value="">Todas</option>
+            </select></label
+          ><label
+            >Existencias<select id="stock">
+              <option value="">Todas</option>
+              <option value="low">De 1 a 10</option>
+              <option value="none">Agotado</option>
+            </select></label
+          ><button id="reset">Limpiar</button
+          ><button id="export" class="primary">Descargar CSV ↓</button>
+        </div>
+        <div class="cards" id="catalog"></div>
+      </section>
+      <footer>Tienda de ropa　 /　 Proyecto académico · ISIL</footer>
+    </main>
+  </body>
+</html>

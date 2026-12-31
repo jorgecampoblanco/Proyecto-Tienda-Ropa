@@ -1,5 +1,12 @@
 # PA1 — Programación Avanzada de Base de Datos
 
+## Vista interactiva
+
+Busca por producto o color, filtra por categoría y existencias, y descarga en CSV las filas visibles. Los 15 productos se tomaron de [la carga inicial](bd/INSERTS.sql). El valor mostrado multiplica el stock inicial por el precio de venta, sin descontar ventas posteriores.
+
+Abre [demo/index.html](demo/index.html) desde una copia descargada del repositorio. También puedes ejecutar `python -m http.server 8000` en la raíz y entrar a http://localhost:8000/demo/. Los archivos están incluidos y funcionan sin instalar dependencias. La demostración es independiente de SQL Server y no modifica la base de datos.
+
+
 ## Caso: sistema de ventas e inventario para una tienda de ropa
 **Curso:** Programación Avanzada de Base de Datos (4606)
 
@@ -112,3 +119,4 @@ https://drive.google.com/drive/u/0/folders/1mxd989WK-6qh5mBuvgrG0H99LV2OuJ4Y
 Ya hemos podido verificar un canal para subir el video en youtube. Es el mismo video que esta en el google drive.
 
 https://youtu.be/YUuS07AEKTY?si=fCY6ZmrBOguycfZR
+
