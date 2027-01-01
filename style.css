@@ -424,3 +424,29 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+.icon {
+  display: inline-block;
+  fill: currentColor;
+  width: 1em;
+  height: 1em;
+  vertical-align: -0.125em;
+  flex: none;
+  pointer-events: none;
+}
+
+.filters button {
+  display: inline-flex;
+  gap: 9px;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+}
+#export .icon {
+  font-size: 19px;
+}
+@media (max-width: 520px) {
+  .filters button {
+    flex: auto;
+  }
+}
